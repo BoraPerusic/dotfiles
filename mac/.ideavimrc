@@ -1,0 +1,4 @@
+" source /Apps/vim/_vimrc
+set number relativenumber
+sethandler <C-W>O a:ide
+sethandler <C-W>W a:vim
